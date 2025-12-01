@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<meta name="description" content="Personal portfolio - showcase projects, skills and contact info." />
+		<title>Portfolio — Abdulhakim Jemal</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="logo" href="#">Abdulhakim Jemal</a>
+				<a id="github-link" class="github-link" href="https://github.com/Abdu123510" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a>
+				<button id="nav-toggle" class="nav-toggle" aria-expanded="false"  aria-controls="primary-navigation">Menu</button>
+				<nav id="primary-navigation" class="nav">
+					<ul>
+						<li><a href="#about">About</a></li>
+						<li><a href="#projects">Projects</a></li>
+						<li><a href="#skills">Skills</a></li>
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero container" id="home">
+				  <div class="hero-content">
+				  <h1>Hi, I'm <span class="accent">Abdulhakim Jemal</span></h1>
+					<p class="lead">I build web experiences — Front-end development 
+                        UI design, and small web apps.</p>
+					<p>
+						<a  class="btn" href="#projects">If you want  to see  my Projects you can see .</a>
+						<a class="btn btn-outline" href="#contact">Contact me</a>
+					</p>
+				</div>
+				<div class="hero-image">
+					<img src="images/developer.svg" alt="Illustration of a developer — replace with your photo">
+				</div>
+			</section>
+
+			<section id="about" class="container about">
+				<h2>About</h2>
+				<!-- <p>Write a short bio here. Add your role, interests, and what you're looking for (freelance, full-time, internships).</p> -->
+				<p> I have the expreance of real world project on any teach stuck language,  and also I a'm student in east African University . 
+					and I studying  Information Technology department. I have pushin to change my counry  with Technology  
+					like developed country.  I  want do any project in internships,freelance and also learn from seaner developer for 
+					gain deep knowlodge about full stuck.</p>
+			</section>
+
+			<section id="projects" class="container projects">
+				<h2>Projects</h2>
+				<div class="project-grid">
+					<article class="project-card">
+						<img class="project-thumb" src="images/project1.svg" alt="Screenshot of Portfolio Website">
+						<h3>Portfolio Website</h3>
+						<p>This portfolio site built with HTML, CSS, and JavaScript showcasing projects and contact information.</p>
+						<p><a href="https://github.com/Abdu123510" class="link" target="_blank" rel="noopener noreferrer">View code</a></p>
+					</article>
+
+					<article class="project-card">
+						<img class="project-thumb" src="images/project2.svg" alt="Screenshot of Student Management System">
+						<h3>Student Management System</h3>
+						<p>A simple student management demo using Java and SQL to manage records and queries (backend prototype).</p>
+						<p><a href="https://github.com/Abdu123510" class="link" target="_blank" rel="noopener noreferrer">View repo</a></p>
+					</article>
+
+					<article class="project-card">
+						<img class="project-thumb" src="images/project3.svg" alt="Screenshot of Data Analysis Script">
+						<h3>Data Analysis Script</h3>
+						<p>Python script for data processing and visualization — CSV parsing, aggregation, and charts.</p>
+						<p><a href="https://github.com/Abdu123510" class="link" target="_blank" rel="noopener noreferrer">View scripts</a></p>
+					</article>
+				</div>
+			</section>
+
+			<section id="skills" class="container skills">
+				<h2>Skills</h2>
+				<ul class="skill-list">
+					<li>HTML & CSS</li>
+					<li>JavaScript (ES6+)</li>
+					<li>Responsive Design</li>
+					<li>React (optional)</li>
+					<li>Node.js</li>
+					<li>MySQL</li>
+					<li>Java,Phyton, C++</li>
+					<li>GitHub</li>
+	
+				</ul>
+			</section>
+
+			<section id="contact" class="container contact">
+				<h2>Contact</h2>
+				<p> If you Want to work real world project with together? Send to me a message or use the contact details below:</p>
+
+				<div class="contact-grid">
+					<form id="contact-form" action="simbiroa@gmail.com" method="post" enctype="text/plain">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" required>
+
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" required>
+
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="5" required></textarea>
+
+						<div class="form-actions">
+							<button type="submit" class="btn">Send</button>
+							<a class="btn btn-outline" href="simbiroa@gmail.com">Or Email to me</a>
+						</div>
+					</form>
+
+					<aside class="contact-info" aria-label="Contact details">
+						<h3>Contact details</h3>
+						<p><strong>Phone Number:</strong> +251 91 609 9383</p>
+						<p><strong>Email:</strong> simbiroa@gmail.com</p>
+						<p><strong>Address:</strong> Ethiopia</p>
+					</aside>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<p>© <span id="year"></span> Abdulhakim Jemal — Built with ❤️ me </p>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
